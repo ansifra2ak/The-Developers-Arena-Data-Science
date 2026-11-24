@@ -1,0 +1,18 @@
+{
+  "rows": 2000,
+  "columns": 14,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "start": "2023-01-01",
+  "end": "2023-12-31",
+  "days": 365,
+  "observed_days": 364,
+  "missing_dates": [
+    "2023-10-12"
+  ],
+  "recorded_total": 519280.69,
+  "arithmetic_mismatches": 1999,
+  "currency": "Unspecified source units",
+  "categories": 6,
+  "branches": 3
+}

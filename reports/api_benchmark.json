@@ -1,0 +1,9 @@
+{
+  "attempts": 40,
+  "successes": 40,
+  "errors": 0,
+  "mean_ms": 3.272529224796017,
+  "p95_ms": 6.24387500283774,
+  "successful_requests_per_second": 305.524941952356,
+  "scenario": "sequential local HTTP; warm API; cached 30-day forecast"
+}

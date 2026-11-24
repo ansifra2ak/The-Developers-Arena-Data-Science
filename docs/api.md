@@ -1,0 +1,2 @@
+# API reference
+`GET /health` readiness; `GET /model` metadata; `POST /forecast` body `{"horizon":7}` (strict integer 1–30), returns date/forecast records in source units. Invalid input returns 422; missing artifacts return 503. `GET /monitor` process request count, error count, rolling mean latency, RSS; `GET /metrics` Prometheus exposition. API is local-only, not authenticated. Use versioned forecast snapshots for low serving latency.
