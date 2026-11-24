@@ -20,3 +20,10 @@ Data provenance, currency and measurement units are unspecified; 300 rows are to
 
 ## Runtime verification
 Automated tests and model training were executed during packaging. The local Streamlit dashboard must be tested on your Mac; no screenshots have been fabricated. Add genuine screenshots before submission.
+## Project Screenshots
+
+- [All 15 project screenshots](screenshots/)
+- [Model evaluation report](reports/evaluation_report.md)
+- [Automated test results](reports/test_results.txt)
+- [System architecture](docs/architecture.md)
+- [API documentation](docs/api.md)
