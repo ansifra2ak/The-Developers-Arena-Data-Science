@@ -1,0 +1,2 @@
+# Monitoring
+Dashboard reads `/monitor`; `/metrics` exposes Prometheus request counters and latency histogram. Counters reset on API restart and are process-local. Use `python scripts/benchmark.py` for sequential 30-day forecast request performance, not production SLA. Track observed forecast errors only when ground truth arrives; drift is not claimed without new data. For production, scrape `/metrics` using an external collector, alert on sustained error and latency thresholds based on actual load tests, authenticate endpoints, and aggregate across replicas.

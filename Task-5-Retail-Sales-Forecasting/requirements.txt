@@ -1,0 +1,17 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+statsmodels
+tensorflow==2.21.0
+streamlit
+fastapi
+uvicorn
+pytest
+httpx
+joblib
+psutil
+prometheus-client
+nbformat
+nbclient
+ipykernel

@@ -1,0 +1,35 @@
+x-common: &common
+  build: .
+  image: retail-forecast-task5:local
+  volumes:
+    - ./data/processed:/app/data/processed
+    - ./models:/app/models
+    - ./reports:/app/reports
+    - ./notebooks:/app/notebooks
+    - ./visualizations:/app/visualizations
+services:
+  train:
+    <<: *common
+    command: ["python", "run.py", "--prepare-only"]
+  api:
+    <<: *common
+    depends_on:
+      train:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:8001:8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  dashboard:
+    <<: *common
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      RETAIL_API_URL: http://api:8001
+    command: ["python", "-m", "streamlit", "run", "app/dashboard.py", "--server.address", "0.0.0.0", "--server.port", "8502"]
+    ports:
+      - "127.0.0.1:8502:8502"

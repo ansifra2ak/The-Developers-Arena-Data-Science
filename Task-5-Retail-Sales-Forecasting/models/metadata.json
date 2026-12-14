@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "model": "Naive",
+  "selection": "lowest validation RMSE; fixed-origin recursive forecast",
+  "history_end": "2023-12-31",
+  "max_horizon": 30,
+  "training_days": 255,
+  "validation_days": 55,
+  "test_days": 55,
+  "classical_only": false,
+  "dataset_sha256": "e16282fd515ad9ef37f8c6320d5ada2c02c41b19ad791ba168e841bf9a219e04",
+  "units": "Unspecified source units",
+  "test_metrics": {
+    "model": "Naive",
+    "split": "test",
+    "fit_seconds": 3.0166999977154774e-05,
+    "predict_seconds": 2.0124999991821824e-05,
+    "mae": 1047.1621818181818,
+    "rmse": 1265.8601556038702,
+    "wape_pct": 66.29896784862808,
+    "n_scored": 55
+  }
+}

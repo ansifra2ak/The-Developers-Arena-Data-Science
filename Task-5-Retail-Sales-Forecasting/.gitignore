@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# macOS temporary files
+.DS_Store
+
+# Sensitive environment files
+.env
+.env.*
+!.env.example
+
+# AI agent configuration
+.agents/
+.claude/
+
+# Temporary files
+*.tmp
+*.log
