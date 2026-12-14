@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+reportlab
+jupyter
+ipykernel
+nbformat
+
+streamlit
+
+plotly
+
+python-pptx
+
+Pillow
