@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "trained_utc": "2026-11-24T08:32:16.338647+00:00",
+  "algorithm": "Gradient Boosting",
+  "engineered": false,
+  "cv_rmse": 1308693.23193087,
+  "test_metrics": {
+    "mae": 922459.6485219139,
+    "mse": 1845043389995.008,
+    "rmse": 1358323.742704591,
+    "r2": 0.9870448538378236
+  },
+  "train_rows": 240,
+  "test_rows": 60,
+  "seed": 42,
+  "sklearn": "1.9.1",
+  "python": "3.14.6",
+  "dataset_sha256": "0fbcc7efa26b5f24eb4b5167e99578f0cdd48fa62fc8ea73e5f600734a5db1b1",
+  "bounds": {
+    "Area": [
+      520,
+      4999
+    ],
+    "Bedrooms": [
+      1,
+      5
+    ],
+    "Bathrooms": [
+      1,
+      3
+    ],
+    "Age": [
+      0,
+      49
+    ]
+  },
+  "categories": {
+    "Location": [
+      "City Center",
+      "Rural",
+      "Suburb"
+    ],
+    "Property_Type": [
+      "Apartment",
+      "House",
+      "Villa"
+    ]
+  },
+  "target_units": "Unspecified source price units",
+  "parameters": {
+    "model__learning_rate": 0.1,
+    "model__max_depth": 3,
+    "model__n_estimators": 150
+  }
+}

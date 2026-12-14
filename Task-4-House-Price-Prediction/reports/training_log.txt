@@ -1,0 +1,1 @@
+Selected: Gradient Boosting engineered: False test: {'mae': 922459.6485219144, 'mse': 1845043389995.009, 'rmse': 1358323.7427045915, 'r2': 0.9870448538378236}
